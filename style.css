@@ -1,0 +1,183 @@
+/* Base styles matching the blue Google Sites aesthetic */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #cbe0f5; /* Light blue background */
+  color: #000;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #fdf7f0;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #ddd;
+}
+
+.logo {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  font-size: 24px;
+  color: #2d7dd2; /* Blue text */
+}
+
+nav a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #2d7dd2;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background-image: url('https://images.unsplash.com/photo-1518459031867-a89b944bffe4?q=80&w=2000&auto=format&fit=crop'); /* Arctic fox background */
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+.hero h1 {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  font-size: 48px;
+  color: #2d7dd2; /* Blue text */
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 20px;
+}
+
+.hero .tagline {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: #fdf7f0;
+  padding: 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  color: black;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h2 {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  color: #333;
+}
+
+footer {
+  background-color: #2d7dd2;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+footer p {
+  margin: 5px 0;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.footer-links a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: underline;
+}
+
+/* Inner Page Styles */
+.content-container {
+  max-width: 800px;
+  margin: 40px auto;
+  background-color: #fdf7f0;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.content-container h1, .content-container h2 {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  text-align: center;
+}
+
+.content-container p {
+  line-height: 1.6;
+}
+
+/* FAQ Styles */
+details {
+  background-color: #f4ebd9;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+summary {
+  font-weight: bold;
+}
+
+/* Types Grid Styles */
+.types-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.type-box {
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.type-header {
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+  border-radius: 5px;
+  margin: 20px 0 10px 0;
+}
+
+.genus-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 30px;
+}
+
+.genus-sub {
+  text-align: center;
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 15px;
+}
